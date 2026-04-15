@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+// Bloco: produtos
+.produtos {
+    max-width: 640px;
+    width: 100%;
+    margin: 56px auto;
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    grid-column-gap: 1%;
+}
+
+// Bloco: produto
+.produto {
+
+    // Elemento: produto__imagem
+    &__imagem {
+        width: 100%;
+    }
+
+    // Elemento: produto__nome
+    &__nome {
+        font-size: 1.2em;
+        margin: 8px 0;
+    }
+
+    // Elemento: produto__descricao
+    &__descricao {
+        color: gray;
+    }
+
+    // Modificador: produto--em-destaque
+    &--em-destaque {
+        border: 2px solid gold;
+        padding: 8px;
+        background-color: #ffff42;
+    }
+}
